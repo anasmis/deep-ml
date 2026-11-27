@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T16:33:01.530Z",
+  "generated_at": "2026-11-27T13:22:31.180Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -168,6 +168,17 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-11-14T16:33:06.289Z",
       "last_pushed_at": "2026-11-14T16:33:06.289Z"
+    },
+    "math:14": {
+      "kind": "math",
+      "id": "14",
+      "title": "Orthogonality and Projections",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/14",
+      "path": "math/0014-orthogonality-and-projections",
+      "first_solved_at": "2026-11-27T13:22:30.409Z",
+      "last_pushed_at": "2026-11-27T13:22:30.409Z"
     }
   }
 }
