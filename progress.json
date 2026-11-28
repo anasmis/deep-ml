@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:20:40.179Z",
+  "generated_at": "2026-11-28T15:42:30.429Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -216,6 +216,19 @@
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-11-28T15:20:39.371Z",
       "last_pushed_at": "2026-11-28T15:20:39.371Z"
+    },
+    "problem:69": {
+      "kind": "problem",
+      "id": "69",
+      "title": "Calculate R-squared for Regression Analysis",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/69",
+      "path": "problems/0069-calculate-r-squared-for-regression-analysis",
+      "first_solved_at": "2026-11-28T15:42:29.554Z",
+      "last_pushed_at": "2026-11-28T15:42:29.554Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
