@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:19:38.343Z",
+  "generated_at": "2026-12-04T08:27:36.621Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -240,6 +240,19 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-04T08:19:37.867Z",
       "last_pushed_at": "2026-12-04T08:19:37.867Z"
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-12-04T08:27:36.165Z",
+      "last_pushed_at": "2026-12-04T08:27:36.165Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
